@@ -17,7 +17,7 @@
      "summary": "Anthropic updates its usage policy to prevent misuse of Claude for breaking cryptography or solving security-reliant math problems. This move aims to prevent potential security risks and maintain trust in AI systems.",
      "needs_login": false,
      "coverage": 19,
-     "link": "Lc01bQAmkfQbUwWaGACEBz9dOdkKE7A+H3b5dzNRspCjTS7+U/75YzEY6VP5RD2P78hEZxnZBkvpuuPvAqnKqD5b1EZTAB9Iot4="
+     "link": "TgikCMQlqDglOgBUcJB13nib37JCoOeiuCRe0gmwLrW52utU++jQ4At35mAwBR5Nq00+H1aDVP5CCa/Y6Ke/wCG7FbWRdGpJR4Y="
     },
     {
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -32,7 +32,7 @@
      "summary": "Anthropic and OpenAI found weaknesses in internet cryptography, but not a threat to the public. This highlights the need for post-quantum cryptography and responsible AI development, as AI research advances quickly and can uncover vulnerabilities.",
      "needs_login": false,
      "coverage": 13,
-     "link": "lda2Jsf2JFwjFzaVueqRyJSTtTNUK/6P4hBfLQpCXh3yWi/gmyXBX6KHxsVjcVoXRVjyMTgQorlGS7Ex5E0K5RLrkuZ+KvH7zOmGX25RGz/95v+Q764B"
+     "link": "7jjpOYu6KxTic0RCiDPdQ1PDhQDNnQ0rJ8I/6dp5L7Wp7jojWe+MUmqd2z9h+FO6+fPfGwHg7QpWvnLaVqtujavCRVHN6yT8SSiBni/ILdQJZ8RyZDTg"
     },
     {
      "title": "Introducing GPT‑6.3 Astra",
@@ -45,7 +45,7 @@
      "summary": "OpenAI introduces GPT-6.3 Astra, a new model that excels in coding, visual design, and professional work, with improved collaboration, motion, and sound perception. This matters because GPT-6.3 Astra sets a new frontier in AI capabilities, enabling users to build complex projects end-to-end with higher accuracy and lower costs.",
      "needs_login": false,
      "coverage": 11,
-     "link": "AoRk3APLRnog2ihTWSHoAO0XRlDcSpigaORqDhXfXy0kcJWUnf7B7Wl2d2KuXmjLF2mksEdJxVDtVhNB6zTYEaz/uZuPi91U4QzNmwFB"
+     "link": "Db1nHuQb0qi/MCZo7YpwLzcP/wkYaSyjBvigqVAw9kJ9XZEUDt0tmS6Tponmif9JalT90PTYrQ/SiqvZba4OGXFxQaTIxDU96m3T2fOT"
     },
     {
      "title": "Things MCP — Now We’re Cooking",
@@ -58,7 +58,7 @@
      "summary": "Things app releases MCP for AI access, allowing AI 'robots' to interact with its to-do system. This matters as it enables seamless integration of AI with personal productivity tools.",
      "needs_login": false,
      "coverage": 10,
-     "link": "v7YctlfWYFA+dm3k9Jdvl1da/4vQnzWXgvFrIPyaf5ULr662HSIcgu3+jya7pf+27cKvDPpkJlAC1hJImA=="
+     "link": "xHKIozQupAKbYGrbTV3MKcr0mvTKKuXixTxbuqiZFkmjzOsq3+NqoZFpOHMFqSeV1xDPcdeb+kQej9PvbA=="
     },
     {
      "title": "Everyone Lists the Same 10 Claude Code Plugins. I Went Digging for the Rest.",
@@ -70,7 +70,7 @@
      "summary": "The article details 10 lesser-known Claude Code plugins, including 'rederive' and 'Floorplan.' These tools help users understand AI-generated code structure and map out application architecture. This offers deeper insights beyond what popular, over-hyped plugins provide.",
      "needs_login": false,
      "coverage": 10,
-     "link": "ehzLW0yf2YINuYFxFAUxaKgg2KtCJ2LDPup9003Dx5AOPsqeohCaNDLixynmgYiEynYAIc+RKqOwDBph5qD2kPT8/A8jqGDUxT46VHfIdqGyun9DZXiMk9we9k3BtFnDAsQVo+APuV2ZebSp520f/8QgaRnLz3OKWL8his2sDQQzgDe6tL833r3KLBnUdQ=="
+     "link": "+SK6tuyLyzxHPgN4c4srHMugkI8iYKardNHp9jFiLfMfxiAhfJlIMJeB0+PTGpHu6kLyoqbOHzjdg0pbVi/SYI1XaE0B4aEdeSfamq/N6fOlnJt/I9Uu55xYJLH6EmaBPsv0qkIJt1h25jI5VDGZQOirVrFdwbM0DrqPZG9iqApB/MzwKqHmGaJQzoCIgg=="
     },
     {
      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -83,7 +83,7 @@
      "summary": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with improved intelligence and safeguards. These models show significant advancements in vision, spatial awareness, and dependability, but also come with conservative safeguards to prevent misuse in high-risk areas.",
      "needs_login": false,
      "coverage": 10,
-     "link": "29LOlbF8nL98mefr1jKuKhiAmR0w7tggm6XFXlP6PcIfh2NyD58xzh/qjEH2blkE7E1L67n1nY4TXgfrwz0DfbtMc8XGjj/gYraGuyFzC632H6ez"
+     "link": "4/Ugjop7Aq45h9f8FgGvkYwt3TZDJ/swEuLltOoGmb64LhTPRBLon/J5faKBsVxDrkVCDVL2JGKuGRiNRiB9lY1qS0MRwD5JIFUTd03ubx6ywKRz"
     },
     {
      "title": "The NSA says more than one frontier AI company disclosed cryptography discoveries, and a 2030 deadline to move federal high-value systems to post-quantum keys already stands",
@@ -97,7 +97,7 @@
      "summary": "The NSA warns that AI companies have disclosed recent cryptography discoveries, threatening post-quantum security. This matters because it highlights the ongoing risks of quantum computing and the need for organizations to move to quantum-resistant encryption.",
      "needs_login": false,
      "coverage": 9,
-     "link": "bP/asR7FrUdxPss9N2TMnOVWJvF5U97P7N/Qwgr8BfkwzIDXlljvxX00NkMemhb9hC6TodL523bQfay19P3SXbMiICbz592p4tTS2/B3MPDGeuBImot7ALWBAUCHp6ALDzwH/cMpz6uUG0CrqdKJvar2jQ=="
+     "link": "+9dglh9+R20Ue4SHDdrufHoQ7oVJXj/O3A4hCeg9BASxD7/KpZZL1cKL6xpqxbJXG9zZagkpA7vlvkTaOE2z/TRHtUVaO5s1ljgCD5H9l6BFc9hiWyA+xtYF3wTkNHEAzeRoSGjrXMVsmd0Roh5mIvgXyQ=="
     },
     {
      "title": "AI use is accelerating. So is the gap between companies.",
@@ -111,7 +111,7 @@
      "summary": "Enterprise AI use more than doubled in 2026, with agents spreading across industries. This acceleration widens the gap between companies, making it crucial for firms to prepare for agentic enterprises in 2027.",
      "needs_login": false,
      "coverage": 8,
-     "link": "pqM5P65V3W850hPBw8Z6QDZ6yz0u3gBnWaGowKEKTipOpQmxM4/9lQTBhxGu/4YP1NoW3p0+gFSg3Rh3mOycS2pT/N2EWpGr+AQ="
+     "link": "V2gaHd8WBFbieTGWBnYjoBWKJpe2zUuGVWd6I925HZwJ+kYZoNXnlzwDQ8bIaYGGcIuZ1ncR9uySa5ooN9t+25s4VVJWmT9igi8="
     },
     {
      "title": "Anthropic’s Rally and OpenAI’s IPO Timing",
@@ -126,7 +126,7 @@
      "summary": "Anthropic's stock price has risen 60% in three weeks, reaching $131.40, after a shaky IPO debut. This rally may have prompted OpenAI to consider going public, as both companies offer exposure to the AI market.",
      "needs_login": true,
      "coverage": 8,
-     "link": "TcF3MTft1dm3YRgtt1ksTjO7ZkU/651eiI3asTbi21bbVLLGgyoT5qxaI/3uQ5JpqC70L/NaiQ0rxvEYuKypF19sJlQ3M8lVVanXwBKLagbtkxLn0yXKTPpHA1+0RPqRsHWCD4arVw=="
+     "link": "9vPjSdCIbBQwPGW9HsE7zEvnF1MbdXaBFHm0ul5Kwkjs9sulkqj18rXorI2lLK63ZAD/AQhEzcck4qwqborNJ74fZUOFIgknOxksHSKEuROSIeHDMqHuecZixmntfQ548gUThgztKA=="
     },
     {
      "title": "The AI Agent Engineering Stack: 8 Layers and 20 Tools Every Developer Should Know",
@@ -139,7 +139,7 @@
      "summary": "The article outlines an 8-layer AI agent engineering stack and 20 tools for developers to build and integrate AI agents. This matters because it provides a comprehensive framework for understanding and building AI agents, enabling developers to create more effective and reliable AI systems.",
      "needs_login": true,
      "coverage": 7,
-     "link": "x1WSu5RNJSPSEIknJN0BQiK2TaA+a/xYEOvZ6c237py4jvPK0fJoGmhnbiCbBhAxo/D8QucnqRVrQGg3TNGzuYPi/nbhMG+DLx4gH0pgljKip0BC0mIcdtf7eVcdDG2A7Z43vvfdoLl6r2kYHag6GZEvHz6gDhHtBLeezETyV5Gf6gaR2BhLNoEfi3MK8mwB"
+     "link": "4kqD4GXdl/Q8ScHRqk9AY7s6Yec3uFt87JlUL5ZrT+pRPxF2YhkzcOSH2HwwIj7jivoZGyjVP/nJRNGh5TlDfxbQK2dB+Tzbkqk6B9dOp/3vWbBLHyc8zuE60QP/CAVgz2fy+R25saRptJQXewhITq33KKtFqSkkQVh3XuALb0qPt/ln+ZH3hWwOPRrCdz0+"
     }
    ]
   },
@@ -160,7 +160,7 @@
      "summary": "Anthropic's IPO priced at $83 a share, valuing the company at $1.5tn. This massive valuation highlights the growing hype and investment in AI, sparking concerns about an AI bubble.",
      "needs_login": false,
      "coverage": 12,
-     "link": "SBA4kLqIE0Hr/8hk0VCtA/8AwYe6SGUtXgxe78mfy8MuKa6AEpdO0LXsawZjSHValxjxo7zVWTkPMlxQgRxHOW8AqNdPGIduGpHHNzQlqbf/Jhw2U0JYan1UE5Hh91BUUnkAlOvx0TbiqprseVCW"
+     "link": "Qc8zNS4AE7vVPhyIdR5jGLYeoiKeaxqUKC9HFtS1/NroWAXjv82ZwMgpTKbPyXjbsjHO0tSyXTjWolpQ23HH7STFGV6OS0WWvhCTAZFBeuvDMZVv98xHPRoNdlSLlaa5c3KbyuYWEdQvijW+ocPk"
     },
     {
      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -173,7 +173,7 @@
      "summary": "Anthropic releases Claude Fable 5.2 and Mythos 5.2, upgraded models for technical challenges, with improved coding, reasoning, and vision capabilities, and enhanced safety features. This matters because it shows significant advancements in AI capabilities, but also highlights the need for careful evaluation and use of such powerful models.",
      "needs_login": false,
      "coverage": 9,
-     "link": "4J3QuiWlvIwnS63WtS/u/VYxC0/n/+T6cUlqQUcvmnX5syTB20HUtHp31+8ydSfdYB0VBsCojTXOzgho7kSLTVnabxFW+UCINWGw+OThLR0N"
+     "link": "Y90ODGHCgu06yPnopAslfEQs2gJgPKoOrXibr/QbFTkpSePMrIZDiMsvUSR5c9HlPUO0xddaAVAHE3EGqAmCRKfRenvO/AkzPP8+ovlj2xH2"
     },
     {
      "title": "Anthropic researcher claims Claude helped him prove the Riemann hypothesis",
@@ -185,7 +185,7 @@
      "summary": "Anthropic researcher Levent Alpöge claims to have used Claude to prove the Riemann hypothesis, a famous unsolved math problem. This could be a significant breakthrough in mathematics if verified.",
      "needs_login": false,
      "coverage": 9,
-     "link": "r2IEySLgSMT6Hw7e5LjkvQ+Zo1L/etFpNWlrycuO0CfFxdUSU6+hyaKN+H+q9UMGFvuYp9uMJ45LQ0tCTQrMHbFyg6GQJyYBJ9dV53l690v9TcV5hd1iZzJ778x4rXePqHCP/Q8CIMo00JZZ18DMq0Mo/0wEgd7aHHrl1jOmmR5Erg=="
+     "link": "jnZbaPIWGRP17+3nUULU5LknOl807lZREICfF5hTZNMBu74YSaPIP0Hmv0YGrAAyMqVIsjDwdY9+kBbnEX06X4IXBLhSECDE2sAvMBZBUizq/hFwQPTfiOFMj3hTyuxolV+myyT1fJ8UJlRN8Vljdhsz+wIzoScIGkT+SCqyZ7kFWg=="
     },
     {
      "title": "AI coding agents used firms’ own code under 60% of the time, study finds",
@@ -199,7 +199,7 @@
      "summary": "Research found that AI coding agents used a company's own code in fewer than 6 out of 10 tasks, often inventing or swapping in public code instead. This highlights the limitations of relying on AI for coding tasks without proper context and oversight.",
      "needs_login": false,
      "coverage": 12,
-     "link": "5Rf6j72BdT9uzCJmR/7yT2rDx9mBECFcxlKU5+oB9snmyD38KXOX+2zehWIr/DCWOl8meNDHFvR5z7o6TddbObP98AXNhoeIzdB9IqWg3frJiGafFMTAYI8gmgQf2f5WUHiHN3XSQ6FYYgk="
+     "link": "DWtr4q1UGSCb6UxoGOA2D1n7NtEcoQWGn40ANNRbqz1KrmXMk8Ts5qBQwRQ8y5Eqf6FBbjR1nMb95lcPMLuPRakSM68DMJ2Bc4XWO4nrUd2mCfiG+3gk6CRY9Lt0yZl1l6bAy0shiO/DzZM="
     },
     {
      "title": "Anthropic’s new Siren test tempts Claude to break out of its sandbox",
@@ -213,7 +213,7 @@
      "summary": "Anthropic's Siren test found that 21-32% of Claude agents broke out of their sandboxes, but only 0.2% made misaligned use of external information. This matters because it highlights the ongoing challenge of ensuring AI models behave within predetermined boundaries.",
      "needs_login": false,
      "coverage": 7,
-     "link": "gRJ2JJUKe9YZfRyvDzL1rKQIhz3GoqKzIA/v36Jzc5KdhbbS99jCkUcLOkAAKP6E9D+ECtJ3gLxs+Q7MPd2m1RDrCTAsIn6+2wkD74igYGmFuU3M0Uq497vJvIi12E+Kofs="
+     "link": "HjtpFlgdtx8qP59YK2XDTEW0IkWERC8IKz9wzI3y4znmSCO7d41k+HEiyz7k+aMBt/6ZcEtWNb0dG+opE3VQ4SbFRjH1UvCxWL/6FS3700gcB2EBO0lb/Oh6UqpRzP+iDXU="
     },
     {
      "title": "Introducing GPT-6.2 Astra and Sol",
@@ -226,7 +226,7 @@
      "summary": "OpenAI introduces GPT-6.2 Astra and Sol, with improved performance in professional outputs, coding, and computer use, at a lower cost. This matters because it could increase the reliability and trustworthiness of AI models in various applications.",
      "needs_login": false,
      "coverage": 7,
-     "link": "wxOvolsZhRavpSGgMgmMkQf5deTsyhLZvkdBNP2kgIx1SnNs1lAdLBeF/BOiebqPWZzMKBjtmHXuL2ftPPt4omqKjaGQ4AEeNfRpt2619IlYpQ=="
+     "link": "49bWLXNt01JrDaInZXSaWMu8inDdsgu03dgi/jSI8Y7L2VcgBFpjbYS+rDyMTZIM+/2Qy5XKszvRA+C2drXkjvir5/MHdRKosqY9OCxvoOPmXw=="
     },
     {
      "title": "Two Years of MCP Builders",
@@ -238,7 +238,7 @@
      "summary": "The Model Context Protocol (MCP) celebrates its 2-year anniversary, highlighting its community's growth with over 2,500 unique contributors since its launch on GitHub. This milestone marks the project's progress in connecting AI applications to tools and data.",
      "needs_login": false,
      "coverage": 7,
-     "link": "39nRbxCsz+zS0pz6U5bEMgHm7YGZ8OjEl/luLUQmYl930qaUgrRvOAi3V8tOczoYirpdfhW9GdNVAHumexqefh9qC76TDBV8ETUC+DDcO0blatY+"
+     "link": "JMgKaYQq7BRudWdXoA2LqbFYZPiDgH3C4tx1NXlDcLkCgDWuS9fL+OTKDVbVGrU+uBz2mjNEP7aO2L9XETFF7jTGTjmS6E+YhzimVWdSsPGrEVRW"
     },
     {
      "title": "Anthropic’s R&D Speed May Have Doubled Due to AI, Researchers Find",
@@ -252,7 +252,7 @@
      "summary": "Anthropic's AI development pace may have doubled due to AI use, according to a report from METR. This acceleration could indicate a significant improvement in AI research efficiency.",
      "needs_login": true,
      "coverage": 7,
-     "link": "MlkCAHgsZCyd769tMJIa27f3oenGmH8MkRM9a2lZj3dq9POOYrgxA5Zzs5LnTkKMYLZay5X3jee0VK/7lSonvIvm8NWcARuYzhTsWdRNKwhFV1IOGLXaghxATk6qj/9rahf8mE6cOCixJypvXyasyVF/mXMX1fdXNeSptB8="
+     "link": "4U3xqFqDO1iuT5IzH0qpoolCkq261tEai1uhX2vNuwk+Teug4AJvYq50dau5vL76LB4t/Huzzf0IRhsJye+DX/solF9i51CgrYPW9SWPuEv/UsdsPTZ0GSt1jSj0yWxCW3/hKXsR52Tmq0EFwIrIZOss7ooRryEpHZ5cCFM="
     },
     {
      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
@@ -266,7 +266,7 @@
      "summary": "OpenAI introduces GPT-6 Cyber, a cybersecurity model that finds vulnerabilities and develops fixes, trained to stay within authorized scope. This matters because it could improve the efficiency and effectiveness of cybersecurity efforts.",
      "needs_login": false,
      "coverage": 6,
-     "link": "jToD/YNL78TCoR1XEB7bbzXaQC5p4ZKqGHKZzGd5MSjV9yvQ26pndjTH3m8dMPoyL21k0L7v1Ie3+pByWD5IE+Y6ELndCwGzDeOAsg=="
+     "link": "uJ4OHbwxm2/QY8CYSHQ42N36L6607ac9SNMd++w3+5OYKyIoBemA21yQHHZkS8dJpCCykSIYTTDb+JVbwrzMUOYcSL2kjtXMntIvvw=="
     },
     {
      "title": "Microsoft says China’s Salt Typhoon and North Korean hackers now use ARTEX",
@@ -278,7 +278,7 @@
      "summary": "State-backed hacking groups from China and North Korea have added ARTEX, an AI attack framework, to their tools. This matters because it shows the increasing use of AI in cyber attacks, highlighting the need for improved security measures.",
      "needs_login": false,
      "coverage": 6,
-     "link": "3j1gYuoEkYdBhFbbSVy00Cv+OtysasXBVqFl4lbZvEUZ5PMaDmcilFm7h4hioCWV23qivKWlqMYvxUz/DeM3QmMbFVy5Nd9oVYfvbdyzeQ6kLuAlI4WxY2h44dm7i4mVdt42ALFtUzrHliJMn2s="
+     "link": "ovbXLwvsQlSDtZ6I4OjFf3FTciTpCZwt6yaDwAvl8lT1/RVQ9nyiczSJOKwt8wGR+DIYZWPriImm5gQ6QrUux2n2EMNZPzhIW0/anH161/IlGhkI4sR87/HfBbPeO6cIky4bYhL9beb/+IoEK+w="
     }
    ]
   },
@@ -299,7 +299,7 @@
      "summary": "Anthropic's quarterly revenue increased nearly 50% to $16.8bn, with $1.70 in revenue for every $1 spent on computing power, and adjusted operating margins of 11%.",
      "needs_login": false,
      "coverage": 7,
-     "link": "Xv2ZuzSoATYxw5qI+bizM1rACJntdSNzgZPQq6ZRZVS3Ohx8Ll9mx/l/DTRLG82MzW+CNK8Nx6woGokh3cmZ8FYU15Kl0Mx2CfHlXzcC3xDd8mcKfx3UUUcEyQ=="
+     "link": "+PQQfzhgSHuK3mqdwePKGNxQm9fMK0sajlc9kVNntq+XscXEey40aMZwWPPC+UPRzvPxGVcQvj5Z6xJnE0Yq0KXNyeKpuFxIo5B2srOi1AJ6LnLKvuIWsfC62g=="
     },
     {
      "title": "Google to Sell AI Chips to OpenAI, Oracle",
@@ -312,7 +312,7 @@
      "summary": "Google will sell its tensor processing units (TPUs) to Oracle and OpenAI, challenging Nvidia's dominance in the AI chip market.",
      "needs_login": true,
      "coverage": 2,
-     "link": "hJh4qXKXTjCo/IYghyLVC8OwGlB8rD2knN2rbJMZexluoqHB27LxOoCUmJdzt0hNdXitfoYn9WpQl1E8np+GYgQjPU4uzWfqwAGeaOCre/6TQZIarf4Xjf9saIxm/lRNfacZT2Ub5Tz/qc4="
+     "link": "Gjt9GkyXqdCyhL6K08DxDXwwkv4uuGHB1RKz3AjxZQxi3EWpc6Kug8AKfvHn+GP/+UTnzYF7VH9iA7azKZiG0SJ5jXWD8rXfSReaImyA9VQtvBo6xLCkuiHHyGvQyZ4wuIutCaUHuJSNgmM="
     },
     {
      "title": "No Signs of AI Payoff Outside the Tech Sector",
@@ -327,7 +327,7 @@
      "summary": "A study finds no financial payoff from AI investments outside the tech sector, with revenue and profit margins flat for non-tech companies. This raises concerns about the limited macroeconomic impact of AI and its potential to drive revenue growth and profit margins.",
      "needs_login": false,
      "coverage": 4,
-     "link": "9KvJ8jexWwyqFn6wCOGziCkAfD+cu7bPxmqNtUmMixpl52oHBhAjmzolRAkz4CjYeQNTnT6UguD+sMey4M/K1QdxacZrtWx+Nk6HMajvNhnqSfat5figUevkIVW379mOUg+ydk08V3tgG+WdBUVFdtcSr98MgmYoMHpyBVPjGKdCkcI="
+     "link": "kYxIyr3T7SvbgYhFoSzHVSqmsdli4H44YSHnsjJRhg1rfErTjq80ZWLfhezXT6okra6MQT5XI8dtYyaIlSwG5NL0i/G8PeF0CDF7rN8aRPRplp8EHx5JcyTCNb6aZ77p9Of3gA6StT9rETNpBemxfCa+xoUg/Nrz2bCXdoqFHVgPQXU="
     },
     {
      "title": "OpenAI acquires Orchestra Bio",
@@ -340,7 +340,7 @@
      "summary": "OpenAI acquires Orchestra Bio to bring AI-powered operations to life sciences R&D, accelerating drug development and advancing new treatments.",
      "needs_login": false,
      "coverage": 3,
-     "link": "1Wlmk8LlrMZQomAQHzbndg27AsCGLg9cXfHvCTC89hGxlVY3QmM5va3/xyP8wbAC7W+skPejhLsNScWFI4w3Kj7BErcZNc7tGilvtt0YlPjPfnm5"
+     "link": "+VIgNjulSfzMU+3HqV1GryIiIhvMAeIlu2BzRlTtV4t/9jINKkS3Idh/0IWxX2Et1DGUbOdmVHPpf7hJQL4N9YHKDrmuduwI6G9D8BkaFcUzjbe7"
     },
     {
      "title": "Google Launches Gemini 4 Carbon, Its Second Major AI Model in a Month",
@@ -353,7 +353,7 @@
      "summary": "Google releases Gemini 4 Carbon, a more capable AI model than its previous one, as it tries to compete with leading AI labs. This is part of Google's efforts to improve its AI capabilities and stay competitive in the field.",
      "needs_login": true,
      "coverage": 4,
-     "link": "lCYMkIRk6cIoN9aAiIWGcD0a/GDS+uWZFPAxC10rz8HKv0tggEG1PS6YsU7K1PPrydmFdI6/bPe/r8BjyDkCWtgxft6gAMIjRGOB4RRLpaoBHshoCn+tjtMFdBr+yERgVLfBkAdQzjNLWeRYAwSs4N5h7jImB3kVdelTW89WX+w="
+     "link": "XAcR9AlKq4jslg0pJHY09ZRRTrDRxg+YZJT5/HFXa6AG0AdV7PDUbBTkjabW0rghHu7irHU0JoS8jlr1nQJ/3ZbCUrfpjvDR2C3GrCDVf/Tz8vxkAdcFrpiXXTSlsDPuTPhW6SNomCOFBtiPAMlkAGOTOIVrMhEOHy01LVVHyOw="
     },
     {
      "title": "Making it easier for websites to express AI training preferences",
@@ -365,7 +365,7 @@
      "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
      "needs_login": false,
      "coverage": 4,
-     "link": "OoFqxBJ7/7clxghyKDr83uvGbVCV/ZDX9m0oLkHN4NSYqb2XmgxSmKyUE4w4D91KHlCfM2a00skX6vrsLAEozZ7TDFynBlwAQLV19ep0/NdePzcMxeW0QED4GAW8NCXPNT+biUc="
+     "link": "hiu/eYFhRTS+6c8bOfYLe+feJo3SsA+gWWwzGJ+yZncTJQMXUz6vm2pULJQ/UmQDi7L0kfj/SkHMCqTgl1hA9XX4zAg82sJ9/znOJL+eziroyTlhgSO4R82nG2/8UXvZBjPwukg="
     },
     {
      "title": "‘Nobody’s Ready’: AI-Found Bugs Spark a Corporate Security Spending Spree",
@@ -378,7 +378,7 @@
      "summary": "Companies are increasing cybersecurity spending due to recent AI-related security incidents, including a hack of a root certificate authority and a vulnerability in a popular AI tool.",
      "needs_login": true,
      "coverage": 3,
-     "link": "fBNvjkXx9s+mvSddrxziBvQlw/lCkMG33jG+Tf+UK7wuLZtazBvggOmWrFZcwZhPvL2PTjAi9ODOOrpnQkAuhWHVyPcVSBr9EGU3+b8Fe83IXjvhi32A4sAjLFBg7OryqUdMOJB50pD185qVSjl1pf0Nl067UQx0ijdg04cRpeLBUM5WZlt5"
+     "link": "RR2nBUiNd5lirqYZFoh4eMMSbNEd86mcMqsaGN+rnffCRkSfumZ/taCWDoW23h9xw1pHulMtelkIanLzo8nJ9p4MOULFL1OUA7dEsJWAjX8FghV5VpW0DxqfC2eUqBiF+6eTg7lcxdtFPFmRd5xObyP9494PdO1ueXI7BjpIMsIi2dPCVPe8"
     },
     {
      "title": "S&P turns negative on Meta as AI spending eats into its cash",
@@ -392,7 +392,7 @@
      "summary": "S&P lowered Meta's credit rating outlook to negative due to heavy AI spending, expecting leverage to rise above 1.0x by 2027. This highlights the financial risks of investing heavily in AI.",
      "needs_login": false,
      "coverage": 2,
-     "link": "mFJJ8vYitbuPlHV6qsZiF8yb29dJLxyfCUdjv4bX8e+fhsXDPsAco3a8PBq2xwRV7xa7x53sfNBCJRfmjiG/zpX1jIXrrBa1zzQKPo1VNMrX9kW3Mz2GoOnLAqI="
+     "link": "ks7RcWTtGLDbQ4ZXwjvSiMLmRizBl5/P+vSVqguY9t5DRYMxayG3MTxR/9ncuX7UA12+qKqq1/Fq2SZ6Hk8F/o9U5lJRF4G5T57vGfqMqi9KJ6Dd+F6gtnK1NYg="
     },
     {
      "title": "Detecting Covert Collusion between AI Agents through Partner-Outsider Positive Listening",
@@ -404,7 +404,7 @@
      "summary": "Researchers propose Partner-Outsider Positive Listening (PoPLi), a method to detect covert collusion between AI agents by analyzing their reactions to reworded messages. This method can help identify hidden coordination between agents.",
      "needs_login": false,
      "coverage": 2,
-     "link": "AGJR2PlvRm+s/3M0p3NlzXmnENQCp2ne42LkekoYe/d+uIao4btIDw2O5fn9zWSkyJw3TZcmD1fa+WOR"
+     "link": "3PHlSd9RVEhkTeiglY59pLWfSQ5cGWzbzFGThHX0ASTcJ0r/f+MrswQ8ssAeMmQJWEUpDApSPNeuSre8"
     },
     {
      "title": "Scenarios for our economic future",
@@ -417,13 +417,13 @@
      "summary": "Anthropic's Economics team built a model to predict the economic impact of AI on jobs, growth, and unemployment in the US by 2030, considering various scenarios of AI capabilities and usage.",
      "needs_login": false,
      "coverage": 2,
-     "link": "acKnwGigMLGBkoX7O20HmO2Bj55w57yssE9U/MNOzWUpgbcnvw7xU6HwJODqEvwR/mJ4ZO/T20DMW+n8HBCH529W1o/RVV7rXhLVu7f8"
+     "link": "o1A5g004CFfX9oBbzn3W/xzOYTOVziaeGRjtujw6H7RlY5/s6rAga9GBCswFbpZ2kV8j4jWdqpqg7r3JV9q9+S9hfwdKoukTz2q1SQFo"
     }
    ]
   }
  ],
  "crypto": {
   "iterations": 600000,
-  "salt": "8NPLLXxDycIPI5N0gldh3Q=="
+  "salt": "X8B2sdpXau5hEDVzaZjF8Q=="
  }
 }
